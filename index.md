@@ -1,6 +1,6 @@
 # Política de privacidad de Bitquest
 
-Última actualización: 28 de noviembre de 2026
+Última actualización: 30 de noviembre de 2026
 
 ## Responsable
 
@@ -46,6 +46,8 @@ Para que elijas a qué apps poner límite, Bitquest muestra la lista de apps ins
 ## Conservación y borrado
 
 Los datos del teléfono se quedan en él hasta que los borres. Puedes borrarlos todos desde los ajustes de Android (Aplicaciones, Bitquest, Almacenamiento, Borrar datos) o desinstalando la app. La copia de seguridad de Android está desactivada para esta app: después solo se puede recuperar lo que hayas guardado en la nube.
+
+Para borrar la partida de la nube: apaga el guardado en Ajustes de Bitquest y borra los datos de Bitquest desde tu perfil de Google Play Juegos. Si no puedes, escríbenos al correo de contacto y te ayudamos en un plazo de 30 días.
 
 ## Menores
 
