@@ -103,7 +103,7 @@ The date and time are recorded when the summary arrives. We do not send your nam
 
 The summary is encrypted in transit (HTTPS) and stored in a Google spreadsheet accessed by the developer. As with any connection, Google's servers receive your IP address; we do not see or store it.
 
-**How to turn them off:** in the game, Settings, the statistics switch. Turning them off also deletes from the phone any that were waiting to be sent.
+**How to turn them off:** in the game, Settings, "Send statistics". Turning them off also deletes from the phone any that were waiting to be sent.
 
 ## Ads
 
