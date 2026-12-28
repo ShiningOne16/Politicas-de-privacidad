@@ -2,7 +2,7 @@
 
 *[English version below](#ocellata-privacy-policy)*
 
-Última actualización: 25 de diciembre de 2026
+Última actualización: 27 de diciembre de 2026
 
 ## Responsable
 
@@ -12,11 +12,13 @@ Contacto: mssg2199@gmail.com
 
 ## Resumen
 
-Ocellata no pide cuenta, nombre, correo ni contactos. Tu progreso se guarda en tu teléfono. El juego usa internet para tres cosas: enviar estadísticas anónimas de las partidas, que puedes apagar, mostrar anuncios opcionales de Google AdMob y, si usas Google Play Juegos, guardar ahí tus logros y tu récord.
+Ocellata no pide cuenta, nombre, correo ni contactos. Tu progreso se guarda en tu teléfono y, si tienes activadas las copias de seguridad de Android, también en tu cuenta de Google. El juego usa internet para tres cosas: enviar estadísticas anónimas de las partidas, que puedes apagar, mostrar anuncios opcionales de Google AdMob y, si usas Google Play Juegos, guardar ahí tus logros y tu récord.
 
-## Datos que se quedan en tu teléfono
+## Datos guardados en tu teléfono
 
-Tu mejor ronda, tus victorias, la mejora guardada, las escamas, las skins, tus logros, tus ajustes y las estadísticas que faltan por enviar. Nosotros no los recibimos, salvo las estadísticas que se describen abajo. Los logros y el récord de Hardcore también pueden ir a Google Play Juegos, como se explica más adelante.
+Tu mejor ronda y las cartas con las que la hiciste, tus victorias, la partida que dejaste a medias, las cartas guardadas, las escamas, las skins, tus logros, tus ajustes y las estadísticas que faltan por enviar. Nosotros no los recibimos, salvo las estadísticas que se describen abajo. Los logros y el récord de Hardcore también pueden ir a Google Play Juegos, como se explica más adelante.
+
+**Copia de seguridad de Android:** si la tienes activada en tu teléfono, Android puede incluir los datos del juego en la copia de tu cuenta de Google, para recuperar tu progreso al cambiar de teléfono o reinstalar el juego. La hace y la guarda Google, según su [Política de privacidad](https://policies.google.com/privacy); nosotros no tenemos acceso a ella. Puedes apagarla en los ajustes de copia de seguridad de Android.
 
 ## Estadísticas anónimas
 
@@ -60,11 +62,12 @@ En la app Google Play Juegos puedes apagar el inicio de sesión automático, cam
 
 ## Con quién se comparten los datos
 
-No vendemos tus datos. Solo intervienen los servicios de Google descritos arriba: la hoja donde se guardan las estadísticas, AdMob para los anuncios y Google Play Juegos para los logros y la tabla de récords.
+No vendemos tus datos. Solo intervienen los servicios de Google descritos arriba: la hoja donde se guardan las estadísticas, AdMob para los anuncios, Google Play Juegos para los logros y la tabla de récords y, si la usas, la copia de seguridad de tu cuenta de Google.
 
 ## Conservación y borrado
 
 - **En el teléfono:** borra los datos en los ajustes de Android (Aplicaciones, Ocellata, Almacenamiento, Borrar datos) o desinstala el juego.
+- **Copia de seguridad de Android:** está en tu cuenta de Google y se administra desde ahí. Si reinstalas el juego, Android puede recuperar los datos de la copia.
 - **Estadísticas ya enviadas:** las conservamos mientras sirvan para mejorar el juego. No están ligadas a ti, así que no podemos saber cuáles son tuyas.
 - **Datos de anuncios:** los conserva Google según su política.
 - **Logros y récord en Google Play Juegos:** los conserva Google; puedes borrarlos desde la app Google Play Juegos.
@@ -83,7 +86,7 @@ Si esta política cambia, publicaremos aquí la versión nueva con su fecha.
 
 # Ocellata Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 27, 2026
 
 ## Who is responsible
 
@@ -93,11 +96,13 @@ Contact: mssg2199@gmail.com
 
 ## Summary
 
-Ocellata does not ask for an account, name, email or contacts. Your progress is stored on your phone. The game uses the internet for three things: sending anonymous run statistics, which you can turn off, showing optional ads from Google AdMob and, if you use Google Play Games, saving your achievements and record there.
+Ocellata does not ask for an account, name, email or contacts. Your progress is stored on your phone and, if you have Android backups turned on, also in your Google Account. The game uses the internet for three things: sending anonymous run statistics, which you can turn off, showing optional ads from Google AdMob and, if you use Google Play Games, saving your achievements and record there.
 
-## Data that stays on your phone
+## Data stored on your phone
 
-Your best round, wins, saved upgrade, scales, skins, achievements, settings and any statistics waiting to be sent. We do not receive them, except for the statistics described below. Achievements and your Hardcore record may also go to Google Play Games, as explained further down.
+Your best round and the cards you made it with, your wins, the run you left unfinished, saved cards, scales, skins, achievements, settings and any statistics waiting to be sent. We do not receive them, except for the statistics described below. Achievements and your Hardcore record may also go to Google Play Games, as explained further down.
+
+**Android backup:** if it is turned on in your phone, Android may include the game's data in your Google Account backup, so you can recover your progress when you change phones or reinstall the game. Google makes and stores it under its [Privacy Policy](https://policies.google.com/privacy); we have no access to it. You can turn it off in Android's backup settings.
 
 ## Anonymous statistics
 
@@ -141,11 +146,12 @@ In the Google Play Games app you can turn off automatic sign-in, change who can 
 
 ## Who data is shared with
 
-We do not sell your data. Only the Google services described above are involved: the spreadsheet where statistics are stored, AdMob for ads, and Google Play Games for achievements and the leaderboard.
+We do not sell your data. Only the Google services described above are involved: the spreadsheet where statistics are stored, AdMob for ads, Google Play Games for achievements and the leaderboard and, if you use it, your Google Account backup.
 
 ## Retention and deletion
 
 - **On the phone:** clear the data in Android settings (Apps, Ocellata, Storage, Clear data) or uninstall the game.
+- **Android backup:** it is in your Google Account and is managed there. If you reinstall the game, Android may restore the data from the backup.
 - **Statistics already sent:** we keep them while they are useful for improving the game. They are not linked to you, so we cannot tell which ones are yours.
 - **Ad data:** kept by Google under its own policy.
 - **Achievements and record in Google Play Games:** kept by Google; you can delete them from the Google Play Games app.
